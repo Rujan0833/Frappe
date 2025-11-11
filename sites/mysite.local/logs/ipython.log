@@ -1,0 +1,7 @@
+2025-11-11 11:44:35,930 INFO ipython === bench console session ===
+2025-11-11 11:44:35,930 INFO ipython import frappe
+d = frappe.get_doc("Dashboard", "Loan Dashboard")
+print("is_standard:", d.is_standard)
+print("charts:", [c.chart for c in d.charts])
+print("cards:", [c.card for c in d.cards])
+2025-11-11 11:44:35,930 INFO ipython === session end ===

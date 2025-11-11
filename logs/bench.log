@@ -1,0 +1,243 @@
+2025-11-09 15:00:00,385 DEBUG cd frappe-bench && python3.12 -m venv env
+2025-11-09 15:00:01,813 DEBUG cd frappe-bench && /home/rujan/frappe-bench/env/bin/python -m pip install --quiet --upgrade pip
+2025-11-09 15:00:02,766 DEBUG cd frappe-bench && /home/rujan/frappe-bench/env/bin/python -m pip install --quiet wheel
+2025-11-09 15:00:04,509 LOG Getting frappe
+2025-11-09 15:00:04,509 DEBUG cd frappe-bench/apps && git clone https://github.com/frappe/frappe.git --branch version-15 --depth 1 --origin upstream
+2025-11-09 15:00:15,360 LOG Installing frappe
+2025-11-09 15:00:15,361 DEBUG cd /home/rujan/frappe-bench && /home/rujan/frappe-bench/env/bin/python -m pip install --quiet --upgrade -e /home/rujan/frappe-bench/apps/frappe 
+2025-11-09 15:00:39,158 DEBUG cd /home/rujan/frappe-bench/apps/frappe && yarn install --check-files
+2025-11-09 15:01:15,848 DEBUG cd frappe-bench && bench build
+2025-11-09 15:01:15,944 INFO /home/rujan/.local/bin/bench build
+2025-11-09 15:01:26,482 LOG setting up backups
+2025-11-09 15:01:26,499 LOG backups were set up
+2025-11-09 15:01:26,500 INFO Bench frappe-bench initialized
+2025-11-09 15:03:46,419 INFO /home/rujan/.local/bin/bench new-site mysite.local
+2025-11-09 15:04:08,016 INFO /home/rujan/.local/bin/bench new-site mysite.local
+2025-11-09 15:06:02,252 INFO /home/rujan/.local/bin/bench drop-site mysite.local
+2025-11-09 15:22:44,677 INFO /home/rujan/.local/bin/bench drop-site mysite.local --force
+2025-11-09 15:22:58,042 INFO /home/rujan/.local/bin/bench drop-site mysite.local --force
+2025-11-09 15:24:35,764 INFO /home/rujan/.local/bin/bench new-site mysite.local --db-root-username frappe --db-root-password frappe123
+2025-11-09 15:27:00,080 INFO /home/rujan/.local/bin/bench new-site mysite.local --db-root-username frappe --db-root-password frappe123
+2025-11-09 15:29:15,368 INFO /home/rujan/.local/bin/bench get-app payments
+2025-11-09 15:29:16,059 LOG Getting payments
+2025-11-09 15:29:16,059 DEBUG cd ./apps && git clone https://github.com/frappe/payments.git  --depth 1 --origin upstream
+2025-11-09 15:29:17,586 LOG Installing payments
+2025-11-09 15:29:17,586 DEBUG cd /home/rujan/frappe-bench && /home/rujan/frappe-bench/env/bin/python -m pip install --quiet --upgrade -e /home/rujan/frappe-bench/apps/payments 
+2025-11-09 15:29:25,025 DEBUG bench build --app payments
+2025-11-09 15:29:25,107 INFO /home/rujan/.local/bin/bench build --app payments
+2025-11-09 15:29:41,222 INFO /home/rujan/.local/bin/bench get-app erpnext --branch version-15
+2025-11-09 15:29:41,853 LOG Getting erpnext
+2025-11-09 15:29:41,853 DEBUG cd ./apps && git clone https://github.com/frappe/erpnext.git --branch version-15 --depth 1 --origin upstream
+2025-11-09 15:29:56,200 LOG Installing erpnext
+2025-11-09 15:29:56,200 DEBUG cd /home/rujan/frappe-bench && /home/rujan/frappe-bench/env/bin/python -m pip install --quiet --upgrade -e /home/rujan/frappe-bench/apps/erpnext 
+2025-11-09 15:30:12,592 DEBUG cd /home/rujan/frappe-bench/apps/erpnext && yarn install --check-files
+2025-11-09 15:30:13,205 DEBUG bench build --app erpnext
+2025-11-09 15:30:13,296 INFO /home/rujan/.local/bin/bench build --app erpnext
+2025-11-09 15:31:02,172 INFO /home/rujan/.local/bin/bench get-app lending --branch develop
+2025-11-09 15:31:02,869 LOG Getting lending
+2025-11-09 15:31:02,869 DEBUG cd ./apps && git clone https://github.com/frappe/lending.git --branch develop --depth 1 --origin upstream
+2025-11-09 15:31:05,286 LOG Installing lending
+2025-11-09 15:31:05,286 DEBUG cd /home/rujan/frappe-bench && /home/rujan/frappe-bench/env/bin/python -m pip install --quiet --upgrade -e /home/rujan/frappe-bench/apps/lending 
+2025-11-09 15:31:06,358 DEBUG bench build --app lending
+2025-11-09 15:31:06,438 INFO /home/rujan/.local/bin/bench build --app lending
+2025-11-09 15:31:21,286 INFO /home/rujan/.local/bin/bench --site mysite.local install-app erpnext
+2025-11-09 15:32:06,682 INFO /home/rujan/.local/bin/bench --site mysite.local install-app lending
+2025-11-09 15:32:18,196 INFO /home/rujan/.local/bin/bench start
+2025-11-09 15:32:18,449 INFO /home/rujan/.local/bin/bench schedule
+2025-11-09 15:32:18,473 INFO /home/rujan/.local/bin/bench serve --port 8000
+2025-11-09 15:32:18,479 INFO /home/rujan/.local/bin/bench worker
+2025-11-09 15:32:18,518 INFO /home/rujan/.local/bin/bench watch
+2025-11-09 15:33:41,873 INFO /home/rujan/.local/bin/bench start
+2025-11-09 15:33:42,125 INFO /home/rujan/.local/bin/bench serve --port 8000
+2025-11-09 15:33:42,143 INFO /home/rujan/.local/bin/bench watch
+2025-11-09 15:33:42,147 INFO /home/rujan/.local/bin/bench schedule
+2025-11-09 15:33:42,163 INFO /home/rujan/.local/bin/bench worker
+2025-11-09 15:36:41,081 INFO /home/rujan/.local/bin/bench start
+2025-11-09 15:36:41,335 INFO /home/rujan/.local/bin/bench worker
+2025-11-09 15:36:41,364 INFO /home/rujan/.local/bin/bench schedule
+2025-11-09 15:36:41,367 INFO /home/rujan/.local/bin/bench watch
+2025-11-09 15:36:41,389 INFO /home/rujan/.local/bin/bench serve --port 8000
+2025-11-09 15:43:38,651 INFO /home/rujan/.local/bin/bench pip install -r apps/lending/requirements.txt
+2025-11-09 15:44:20,297 INFO /home/rujan/.local/bin/bench --site mysite.local install-app lending
+2025-11-09 15:44:29,756 INFO /home/rujan/.local/bin/bench start
+2025-11-09 15:44:29,999 INFO /home/rujan/.local/bin/bench serve --port 8000
+2025-11-09 15:44:30,000 INFO /home/rujan/.local/bin/bench watch
+2025-11-09 15:44:30,003 INFO /home/rujan/.local/bin/bench schedule
+2025-11-09 15:44:30,040 INFO /home/rujan/.local/bin/bench worker
+2025-11-09 15:45:38,256 INFO /home/rujan/.local/bin/bench --site mysite.local migrate
+2025-11-09 15:45:38,820 INFO /home/rujan/.local/bin/bench build
+2025-11-09 15:45:47,908 INFO /home/rujan/.local/bin/bench clear-cache
+2025-11-09 15:45:48,319 INFO /home/rujan/.local/bin/bench restart
+2025-11-09 15:45:55,214 INFO /home/rujan/.local/bin/bench start
+2025-11-09 15:45:55,439 INFO /home/rujan/.local/bin/bench watch
+2025-11-09 15:45:55,441 INFO /home/rujan/.local/bin/bench serve --port 8000
+2025-11-09 15:45:55,446 INFO /home/rujan/.local/bin/bench worker
+2025-11-09 15:45:55,492 INFO /home/rujan/.local/bin/bench schedule
+2025-11-09 15:47:07,871 INFO /home/rujan/.local/bin/bench --site mysite.local list-apps
+2025-11-09 15:48:48,076 INFO /home/rujan/.local/bin/bench use mysite.local
+2025-11-09 15:48:58,660 INFO /home/rujan/.local/bin/bench build
+2025-11-09 15:49:24,066 INFO /home/rujan/.local/bin/bench clear-cache
+2025-11-09 15:49:32,349 INFO /home/rujan/.local/bin/bench restart
+2025-11-09 15:49:36,421 INFO /home/rujan/.local/bin/bench start
+2025-11-09 15:49:36,641 INFO /home/rujan/.local/bin/bench worker
+2025-11-09 15:49:36,647 INFO /home/rujan/.local/bin/bench serve --port 8000
+2025-11-09 15:49:36,669 INFO /home/rujan/.local/bin/bench schedule
+2025-11-09 15:49:36,678 INFO /home/rujan/.local/bin/bench watch
+2025-11-10 07:15:22,073 INFO /home/rujan/.local/bin/bench start
+2025-11-10 07:15:22,353 INFO /home/rujan/.local/bin/bench schedule
+2025-11-10 07:15:22,356 INFO /home/rujan/.local/bin/bench worker
+2025-11-10 07:15:22,369 INFO /home/rujan/.local/bin/bench serve --port 8000
+2025-11-10 07:15:22,377 INFO /home/rujan/.local/bin/bench watch
+2025-11-10 08:39:49,543 INFO /home/rujan/.local/bin/bench start
+2025-11-10 08:39:49,763 INFO /home/rujan/.local/bin/bench serve --port 8000
+2025-11-10 08:39:49,765 INFO /home/rujan/.local/bin/bench schedule
+2025-11-10 08:39:49,775 INFO /home/rujan/.local/bin/bench worker
+2025-11-10 08:39:49,797 INFO /home/rujan/.local/bin/bench watch
+2025-11-10 11:02:04,331 INFO /home/rujan/.local/bin/bench start
+2025-11-10 11:02:04,572 INFO /home/rujan/.local/bin/bench watch
+2025-11-10 11:02:04,573 INFO /home/rujan/.local/bin/bench schedule
+2025-11-10 11:02:04,588 INFO /home/rujan/.local/bin/bench serve --port 8000
+2025-11-10 11:02:04,599 INFO /home/rujan/.local/bin/bench worker
+2025-11-10 11:12:30,461 INFO /home/rujan/.local/bin/bench start
+2025-11-10 11:12:30,733 INFO /home/rujan/.local/bin/bench worker
+2025-11-10 11:12:30,760 INFO /home/rujan/.local/bin/bench schedule
+2025-11-10 11:12:30,764 INFO /home/rujan/.local/bin/bench watch
+2025-11-10 11:12:30,764 INFO /home/rujan/.local/bin/bench serve --port 8000
+2025-11-10 11:17:42,096 INFO /home/rujan/.local/bin/bench new-app lending_custom_theme
+2025-11-10 11:17:42,098 LOG creating new app lending_custom_theme
+2025-11-10 11:19:01,209 LOG Installing lending_custom_theme
+2025-11-10 11:19:01,210 DEBUG cd /home/rujan/frappe-bench && /home/rujan/frappe-bench/env/bin/python -m pip install --quiet --upgrade -e /home/rujan/frappe-bench/apps/lending_custom_theme 
+2025-11-10 11:19:02,502 DEBUG bench build --app lending_custom_theme
+2025-11-10 11:19:02,581 INFO /home/rujan/.local/bin/bench build --app lending_custom_theme
+2025-11-10 11:19:51,435 INFO /home/rujan/.local/bin/bench --site mysite.local install-app lending_custom_theme
+2025-11-10 11:22:17,456 INFO /home/rujan/.local/bin/bench start
+2025-11-10 11:22:17,690 INFO /home/rujan/.local/bin/bench schedule
+2025-11-10 11:22:17,719 INFO /home/rujan/.local/bin/bench watch
+2025-11-10 11:22:17,719 INFO /home/rujan/.local/bin/bench serve --port 8000
+2025-11-10 11:22:17,730 INFO /home/rujan/.local/bin/bench worker
+2025-11-10 11:42:49,268 INFO /home/rujan/.local/bin/bench build --app lending_custom_theme
+2025-11-10 11:42:59,069 INFO /home/rujan/.local/bin/bench --site mysite.local clear-cache
+2025-11-10 11:43:04,872 INFO /home/rujan/.local/bin/bench start
+2025-11-10 11:43:05,137 INFO /home/rujan/.local/bin/bench serve --port 8000
+2025-11-10 11:43:05,154 INFO /home/rujan/.local/bin/bench worker
+2025-11-10 11:43:05,167 INFO /home/rujan/.local/bin/bench watch
+2025-11-10 11:43:05,183 INFO /home/rujan/.local/bin/bench schedule
+2025-11-10 11:49:06,956 INFO /home/rujan/.local/bin/bench build --app lending_custom_theme --verbose
+2025-11-10 11:53:58,656 INFO /home/rujan/.local/bin/bench --site mysite.local clear-cache
+2025-11-10 11:54:08,941 INFO /home/rujan/.local/bin/bench build --app lending_custom_theme
+2025-11-10 11:54:16,812 INFO /home/rujan/.local/bin/bench restart
+2025-11-10 11:54:31,431 INFO /home/rujan/.local/bin/bench start
+2025-11-10 11:54:31,686 INFO /home/rujan/.local/bin/bench watch
+2025-11-10 11:54:31,707 INFO /home/rujan/.local/bin/bench serve --port 8000
+2025-11-10 11:54:31,717 INFO /home/rujan/.local/bin/bench worker
+2025-11-10 11:54:31,756 INFO /home/rujan/.local/bin/bench schedule
+2025-11-10 12:00:00,404 INFO /home/rujan/.local/bin/bench --verbose --site all backup
+2025-11-10 12:25:38,630 INFO /home/rujan/.local/bin/bench start
+2025-11-10 12:25:38,925 INFO /home/rujan/.local/bin/bench worker
+2025-11-10 12:25:38,964 INFO /home/rujan/.local/bin/bench serve --port 8000
+2025-11-10 12:25:38,981 INFO /home/rujan/.local/bin/bench watch
+2025-11-10 12:25:39,008 INFO /home/rujan/.local/bin/bench schedule
+2025-11-10 12:27:46,631 INFO /home/rujan/.local/bin/bench build --app lending_custom_theme
+2025-11-10 12:28:18,110 INFO /home/rujan/.local/bin/bench --site mysite.local clear-cache
+2025-11-10 12:28:29,603 INFO /home/rujan/.local/bin/bench start
+2025-11-10 12:28:29,909 INFO /home/rujan/.local/bin/bench worker
+2025-11-10 12:28:29,934 INFO /home/rujan/.local/bin/bench schedule
+2025-11-10 12:28:29,949 INFO /home/rujan/.local/bin/bench watch
+2025-11-10 12:28:29,974 INFO /home/rujan/.local/bin/bench serve --port 8000
+2025-11-10 12:33:12,158 INFO /home/rujan/.local/bin/bench start
+2025-11-10 12:33:12,387 INFO /home/rujan/.local/bin/bench watch
+2025-11-10 12:33:12,391 INFO /home/rujan/.local/bin/bench serve --port 8000
+2025-11-10 12:33:12,392 INFO /home/rujan/.local/bin/bench worker
+2025-11-10 12:33:12,427 INFO /home/rujan/.local/bin/bench schedule
+2025-11-10 12:53:01,317 INFO /home/rujan/.local/bin/bench build --app lending_custom_theme
+2025-11-10 12:53:23,248 INFO /home/rujan/.local/bin/bench start
+2025-11-10 12:53:23,482 INFO /home/rujan/.local/bin/bench worker
+2025-11-10 12:53:23,496 INFO /home/rujan/.local/bin/bench watch
+2025-11-10 12:53:23,503 INFO /home/rujan/.local/bin/bench serve --port 8000
+2025-11-10 12:53:23,539 INFO /home/rujan/.local/bin/bench schedule
+2025-11-10 13:15:49,826 INFO /home/rujan/.local/bin/bench build
+2025-11-10 13:16:15,381 INFO /home/rujan/.local/bin/bench restart
+2025-11-10 13:17:17,157 INFO /home/rujan/.local/bin/bench start
+2025-11-10 13:17:17,379 INFO /home/rujan/.local/bin/bench serve --port 8000
+2025-11-10 13:17:17,380 INFO /home/rujan/.local/bin/bench watch
+2025-11-10 13:17:17,380 INFO /home/rujan/.local/bin/bench schedule
+2025-11-10 13:17:17,410 INFO /home/rujan/.local/bin/bench worker
+2025-11-10 13:20:11,134 INFO /home/rujan/.local/bin/bench start
+2025-11-10 13:20:11,558 INFO /home/rujan/.local/bin/bench serve --port 8000
+2025-11-10 13:20:11,568 INFO /home/rujan/.local/bin/bench watch
+2025-11-10 13:20:11,587 INFO /home/rujan/.local/bin/bench schedule
+2025-11-10 13:20:11,642 INFO /home/rujan/.local/bin/bench worker
+2025-11-10 13:38:45,598 INFO /home/rujan/.local/bin/bench build
+2025-11-10 13:39:10,829 INFO /home/rujan/.local/bin/bench clear-cache
+2025-11-10 13:39:20,166 INFO /home/rujan/.local/bin/bench restart
+2025-11-10 15:09:38,924 INFO /home/rujan/.local/bin/bench build
+2025-11-10 15:10:16,151 INFO /home/rujan/.local/bin/bench clear-cache
+2025-11-10 15:10:16,845 INFO /home/rujan/.local/bin/bench restart
+2025-11-10 15:53:35,366 INFO /home/rujan/.local/bin/bench build
+2025-11-10 15:53:46,650 INFO /home/rujan/.local/bin/bench clear-cache
+2025-11-10 15:53:47,360 INFO /home/rujan/.local/bin/bench restart
+2025-11-10 15:57:15,851 INFO /home/rujan/.local/bin/bench --site mysite.local list-apps
+2025-11-10 16:01:51,081 INFO /home/rujan/.local/bin/bench build
+2025-11-10 16:02:03,600 INFO /home/rujan/.local/bin/bench clear-cache
+2025-11-10 16:02:04,282 INFO /home/rujan/.local/bin/bench restart
+2025-11-10 21:29:21,317 INFO /home/rujan/.local/bin/bench start
+2025-11-10 21:29:21,564 INFO /home/rujan/.local/bin/bench serve --port 8000
+2025-11-10 21:29:21,573 INFO /home/rujan/.local/bin/bench schedule
+2025-11-10 21:29:21,587 INFO /home/rujan/.local/bin/bench worker
+2025-11-10 21:29:21,590 INFO /home/rujan/.local/bin/bench watch
+2025-11-11 11:05:29,340 INFO /home/rujan/.local/bin/bench start
+2025-11-11 11:05:29,568 INFO /home/rujan/.local/bin/bench schedule
+2025-11-11 11:05:29,572 INFO /home/rujan/.local/bin/bench worker
+2025-11-11 11:05:29,585 INFO /home/rujan/.local/bin/bench serve --port 8000
+2025-11-11 11:05:29,622 INFO /home/rujan/.local/bin/bench watch
+2025-11-11 11:23:08,269 INFO /home/rujan/.local/bin/bench --site mysite.local console
+2025-11-11 11:27:46,337 INFO /home/rujan/.local/bin/bench --site mysite.local execute import importlib; m = importlib.import_module("lending.patches.update_loan_dashboard_layout"); m.execute()
+2025-11-11 11:29:29,533 INFO /home/rujan/.local/bin/bench --site mysite.local execute lending.patches.update_loan_dashboard_layout.execute
+2025-11-11 11:30:08,136 INFO /home/rujan/.local/bin/bench --site mysite.local execute lending.patches.update_loan_dashboard_layout.show
+2025-11-11 11:32:33,770 INFO /home/rujan/.local/bin/bench --site mysite.local execute import frappe
+
+d = frappe.get_doc("Dashboard", "Loan Dashboard")
+for i,c in enumerate(d.charts):
+    if c.chart == "Top 10 Pledged Loan Securities":
+        d.charts.insert(0, d.charts.pop(i))
+        break
+
+d.flags.ignore_mandatory = True
+
+d.save()
+frappe.db.commit()
+print("UPDATED", [c.chart for c in d.charts])
+2025-11-11 11:33:05,299 INFO /home/rujan/.local/bin/bench --site mysite.local execute lending.patches.update_loan_dashboard_layout.move_top10_to_first
+2025-11-11 11:35:34,006 INFO /home/rujan/.local/bin/bench --site mysite.local execute lending.patches.update_loan_dashboard_layout.create_custom_dashboard
+2025-11-11 11:37:43,202 INFO /home/rujan/.local/bin/bench --site mysite.local execute lending.patches.update_loan_dashboard_layout.create_custom_dashboard
+2025-11-11 11:39:41,329 INFO /home/rujan/.local/bin/bench --site mysite.local execute lending.patches.update_loan_dashboard_layout.show_custom_dashboard
+2025-11-11 11:41:01,359 INFO /home/rujan/.local/bin/bench start
+2025-11-11 11:41:01,590 INFO /home/rujan/.local/bin/bench worker
+2025-11-11 11:41:01,593 INFO /home/rujan/.local/bin/bench watch
+2025-11-11 11:41:01,596 INFO /home/rujan/.local/bin/bench schedule
+2025-11-11 11:41:01,630 INFO /home/rujan/.local/bin/bench serve --port 8000
+2025-11-11 11:46:17,318 INFO /home/rujan/.local/bin/bench --site mysite.local execute import frappe; frappe.db.set_value("Dashboard","Loan Dashboard - Custom","is_default",1); frappe.db.commit(); print("done")
+2025-11-11 11:46:48,530 INFO /home/rujan/.local/bin/bench --site mysite.local execute import frappe; frappe.db.set_value("Dashboard","Loan Dashboard - Custom","is_default",1); frappe.db.commit(); print("done")
+2025-11-11 11:48:20,318 INFO /home/rujan/.local/bin/bench --site mysite.local execute lending.patches.update_loan_dashboard_layout.set_custom_as_default
+2025-11-11 11:50:19,793 INFO /home/rujan/.local/bin/bench start
+2025-11-11 11:50:20,042 INFO /home/rujan/.local/bin/bench worker
+2025-11-11 11:50:20,054 INFO /home/rujan/.local/bin/bench watch
+2025-11-11 11:50:20,057 INFO /home/rujan/.local/bin/bench schedule
+2025-11-11 11:50:20,064 INFO /home/rujan/.local/bin/bench serve --port 8000
+2025-11-11 11:52:27,107 INFO /home/rujan/.local/bin/bench --site mysite.local execute lending.patches.update_loan_dashboard_layout.move_top10_in_custom
+2025-11-11 11:53:48,895 INFO /home/rujan/.local/bin/bench --site mysite.local execute lending.patches.update_loan_dashboard_layout.show_custom_dashboard
+2025-11-11 11:55:31,000 INFO /home/rujan/.local/bin/bench --site mysite.local execute import frappe
+
+d=frappe.get_doc('Dashboard','Loan Dashboard - Custom')
+print([(c.name, c.chart, c.idx) for c in d.charts])
+print('--- cards ---')
+print([(c.name, c.card, c.idx) for c in d.cards])
+2025-11-11 11:58:28,947 INFO /home/rujan/.local/bin/bench --site mysite.local execute lending.patches.update_loan_dashboard_layout.show_custom_dashboard_details
+2025-11-11 11:59:20,178 INFO /home/rujan/.local/bin/bench --site mysite.local execute lending.patches.update_loan_dashboard_layout.set_custom_charts_order
+2025-11-11 12:00:00,361 INFO /home/rujan/.local/bin/bench --verbose --site all backup
+2025-11-11 12:01:15,994 INFO /home/rujan/.local/bin/bench --site mysite.local execute lending.patches.update_loan_dashboard_layout.show_custom_dashboard_details
+2025-11-11 12:02:04,482 INFO /home/rujan/.local/bin/bench start
+2025-11-11 12:02:04,715 INFO /home/rujan/.local/bin/bench schedule
+2025-11-11 12:02:04,732 INFO /home/rujan/.local/bin/bench worker
+2025-11-11 12:02:04,737 INFO /home/rujan/.local/bin/bench watch
+2025-11-11 12:02:04,749 INFO /home/rujan/.local/bin/bench serve --port 8000

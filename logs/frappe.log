@@ -1,0 +1,9 @@
+2025-11-10 14:31:29,413 ERROR frappe New Exception collected in error log
+Site: mysite.local
+Form Dict: {'app_path': 'dashboard-view/Loan Dashboard'}
+2025-11-10 14:31:31,596 ERROR frappe New Exception collected in error log
+Site: mysite.local
+Form Dict: {'app_path': 'dashboard-view/Loan Dashboard'}
+2025-11-10 14:31:40,071 ERROR frappe New Exception collected in error log
+Site: mysite.local
+Form Dict: {}

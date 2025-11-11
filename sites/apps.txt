@@ -1,0 +1,5 @@
+frappe
+payments
+erpnext
+lending
+lending_custom_theme
